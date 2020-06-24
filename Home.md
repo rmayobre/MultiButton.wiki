@@ -8,9 +8,9 @@ MultiButton is button library for Android. This library provides multiple button
 # Button Designs
 Here are the available button designs and their Wiki pages:
 
- * Speed Dial Button - Wiki page
- * Floating action button (FAB) - Wiki page
- * Expandable floating action button - Wiki page
+ * Speed Dial Button -[Wiki page](https://github.com/rmayobre/MultiButton/wiki/Expandable-Floating-Action-Button)
+ * Floating action button (FAB) - [Wiki page](https://github.com/rmayobre/MultiButton/wiki/Floating-Action-Button)
+ * Expandable floating action button - [Wiki page](https://github.com/rmayobre/MultiButton/wiki/Speed-Dial-Button)
 
 # Examples
 XML example code
