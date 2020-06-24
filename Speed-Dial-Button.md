@@ -75,6 +75,60 @@ Function above will set icons and animations by `Drawable` and `Animation` objec
 
 * `app:scaleType` - Set the scale type: `matrix`, `fitXY`, `fitStart`, `fitCenter`, `fitEnd`, `center`, `centerCrop`, `ceneterInside`.
 
+## Example
+![SpeedDial.gif](https://github.com/rmayobre/MultiButton/blob/master/misc/speeddial.gif)
+
+### XML Layout
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.Toolbar
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:layout_marginBottom="3dp"/>
+
+    </LinearLayout>
+
+    <com.multibutton.library.SpeedDial
+        android:id="@+id/speedDialButton"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="com.multibutton.library.HideOnScrollBehavior"
+        app:collapsedIcon="@drawable/ic_add_white"
+        app:expandedIcon="@drawable/ic_add_white"
+        app:collapseAnim="@anim/fab_rotate_backward"
+        app:expandAnim="@anim/fab_rotate_forward"
+        app:showAnim="@anim/fab_slide_up"
+        app:hideAnim="@anim/fab_slide_down"
+        app:fabColor="@color/colorPrimary"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+```
+
 # Speed Dial Actions
 These are the mini FABs within a Speed Dial button. They are the multiple options to select from within a speed dial. Each action can optionally have a label next them to describe the button's purpose.
 
