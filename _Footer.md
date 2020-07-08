@@ -1,0 +1,1 @@
+Please report issues with the library or inaccurate information from the Wiki to [issues](https://github.com/rmayobre/MultiButton/issues).
